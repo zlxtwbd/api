@@ -424,6 +424,7 @@
       "name": "🍼幼儿园",
       "type": 3,
       "api": "./幼儿.py",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/lubin776/tvbox/refs/heads/main/saoer2022/b.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -433,6 +434,7 @@
       "name": "📝小学园地",
       "type": 3,
       "api": "./小学.py",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/lubin776/tvbox/refs/heads/main/saoer2022/b.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -442,6 +444,7 @@
       "name": "📚初中园地",
       "type": 3,
       "api": "./初中.py",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/lubin776/tvbox/refs/heads/main/saoer2022/b.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
